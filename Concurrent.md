@@ -7,3 +7,18 @@
 * リストの操作（addとか）の際にConcurrentModificationExceptionをスローしない<br>
 * 変更操作が行われるときにリストのコピーに変更操作を行う->配列のサイズが大きいとオーバーヘッドが大きくなるため、<br>
 CopyOnWriteArrayListは適さない
+
+***
+
+### Executorフレームワーク
+ スレッドプールを利用した並列処理実行のためのフレームワーク。
+「ExecutorService」インターフェースと「ScheduledExecutorService」の二つのインターフェース<br>
+<br>
+ExecutorService
+<br>
+* タスクの終了管理
+* タスクの進行状況を管理する
+<br>
+ScheduledExecutorService
+<br>
+* タスクのスケジュール管理に関する機能
