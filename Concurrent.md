@@ -22,3 +22,8 @@ ExecutorService
 ScheduledExecutorService
 <br>
 * タスクのスケジュール管理に関する機能
+
+<hr>
+
+### Fork/Join
+ある程度の規模にならないと並列処理によるオーバーヘッドのほうが大きいかも。。。
